@@ -71,6 +71,8 @@ CONFIG_ZMK_STUDIO_LOCKING=n
 CONFIG_USB_CDC_ACM=y
 CONFIG_SERIAL=y
 CONFIG_UART_INTERRUPT_DRIVEN=y
+# The port opened at 1200 baud restarts the keyboard into its bootloader (usb_bootloader.c)
+CONFIG_CDC_ACM_DTE_RATE_CALLBACK_SUPPORT=y
 
 # Enable RGB underglow
 CONFIG_ZMK_RGB_UNDERGLOW=y
